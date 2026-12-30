@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>2027 출산·육아 지원금 계산기 및 가이드</title>
+  <meta name="description" content="2027 출산·육아 지원금 계산기 및 가이드 안내 페이지" />
+  <meta name="naver-site-verification" content="48766acea9dd0672818d1bdfd82076786242dfdf" />
+  <meta name="google-site-verification" content="J5Uv7sYWDGCsKMi-9G35NA_pb3GWS7fDzHpKXbeMG50" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://whisl1546-star.github.io/" />
+  <meta property="og:title" content="2027 출산·육아 지원금 계산기" />
+  <meta property="og:description" content="2027년 국회 확정 예산 기준 아이맞이지원금·아동기본수당·육아휴직급여를 30초 만에 계산해 보세요." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://whisl1546-star.github.io/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)" />
+  <style>
+    :root {
+      --ground: #F6F7F9;
+      --card: #FFFFFF;
+      --fill: #F3F4F6;
+      --line: #E5E7EB;
+      --text: #111214;
+      --quiet: #6B7078;
+      --key: #000000;
+      --on-key: #FFFFFF;
+      --accent: #2563EB;
+      --accent-soft: rgba(37, 99, 235, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ground: #101114;
+        --card: #1B1D22;
+        --fill: rgba(255, 255, 255, 0.07);
+        --line: rgba(255, 255, 255, 0.12);
+        --text: #F4F5F7;
+        --quiet: #B6BAC4;
+        --key: #F4F5F7;
+        --on-key: #111214;
+        --accent: #60A5FA;
+        --accent-soft: rgba(96, 165, 250, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background: var(--ground);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { width: 100%; max-width: 480px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 36px 28px 32px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 24px;
+      line-height: 1.35;
+      font-weight: 800;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    p.lead {
+      font-size: 15px;
+      color: var(--quiet);
+      margin: 0 0 24px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px;
+      display: grid;
+      gap: 8px;
+    }
+    li {
+      background: var(--fill);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: var(--text);
+    }
+    li strong { font-weight: 700; }
+    .cta {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: var(--key);
+      color: var(--on-key);
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 14px;
+      padding: 15px 16px;
+      transition: opacity 0.15s ease;
+    }
+    .cta:hover, .cta:focus-visible { opacity: 0.85; }
+    .sub {
+      margin: 14px 0 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--quiet);
+    }
+    footer {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--quiet);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card" aria-labelledby="title">
+      <span class="badge">2027년 확정 예산 기준</span>
+      <h1 id="title">2027 출산·육아 지원금<br />계산기 및 가이드</h1>
+      <p class="lead">출생 순위·출생월·거주 지역·보육 방식에 따라 받을 수 있는 지원금을 30초 만에 확인해 보세요.</p>
+      <ul>
+        <li><strong>아이맞이지원금</strong> — 첫째·둘째·셋째 이상 지원 금액</li>
+        <li><strong>아동기본수당</strong> — 월별 지원금 및 2027년 1~6월 소급 정산</li>
+        <li><strong>육아휴직급여</strong> — 통상임금·휴직 개월별 예상 금액</li>
+        <li><strong>가이드 10편</strong> — 신청 절차·서류·지역별 지원 정리</li>
+      </ul>
+      <a class="cta" href="https://whisl1546-star.github.io/baby-benefit-2027/">계산기 바로가기 →</a>
+      <p class="sub">무료 · 회원가입 없이 바로 사용</p>
+    </section>
+    <footer>2027 출산·육아 지원금 계산기</footer>
+  </main>
+</body>
+</html>
